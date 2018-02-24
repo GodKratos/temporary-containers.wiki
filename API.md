@@ -11,16 +11,16 @@ Supported messages are:
 
 ### Open new Temporary Container Tab
 
-`method`: string, createTabInTempContainer
-`active`: boolean, `true` to focus the tab, `false` or `undefined` to open the tab in the background
-`deletesHistory`, boolean, `true` to open a "Deletes History Temporary Container" - only works if the user gave history permission in the Advanced preferences, `false` or `undefined` to open a regular Temporary Container
+`method`: string, createTabInTempContainer  
+`active`: boolean, `true` to focus the tab, `false` or `undefined` to open the tab in the background  
+`deletesHistory`, boolean, `true` to open a "Deletes History Temporary Container" - only works if the user gave history permission in the Advanced preferences, `false` or `undefined` to open a regular Temporary Container  
 
 Returns the return value of `browser.tabs.create` if successful. Returns `undefined` if no tab was created.
 
 
 ### Check if a Container is a Temporary Container
 
-`method`: string, isTempContainer
-`cookieStoreId`: string, the cookieStoreId to check
+`method`: string, isTempContainer  
+`cookieStoreId`: string, the cookieStoreId to check  
 
 Returns `true` if the given `cookieStoreId` is a Temporary Container, `false` if not
