@@ -1,3 +1,6 @@
+You can use the [API](/stoically/firefox-add-on-temporary-containers/wiki/API) in [Foxy Gesture User Scripts](https://github.com/marklieberman/foxygestures/wiki/User-Scripts):
+
+
 Open New Temporary Container Tab
 
 ```js
