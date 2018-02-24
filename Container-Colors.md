@@ -1,4 +1,4 @@
-Open `about:profiles`, click on "root directory" for your active profile, open or create the `chrome` folder, create `userChrome.css` in it, with the content:
+You can only use the provided container colors out-of-the-box because they're hardcoded by Firefox. If you want to change the colors however, you can do so with CSS: Open `about:profiles`, click on "root directory" for your active profile, open or create the `chrome` folder, create `userChrome.css` in it, with the content:
 
 ```css
 [data-identity-color="red"] {
