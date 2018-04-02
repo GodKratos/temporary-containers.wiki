@@ -14,8 +14,11 @@ Domain Patterns can have the following format:
 
 ## Always open in new Temporary Container
 
-**`Enabled:`** Will reopen Tabs in a new Temporary Container if the active Tab isn't in a Temporary Container yet and tries to navigate to a URL that matches the Domain Pattern.
-* `Allow to load in Permanent Containers:` Lets you open URLs in Permanent Container Tabs. In this case Tabs will only be reopened when navigating in the Default Container or in Temporary Containers.
+**`Enabled:`** Will reopen Tabs in a new Temporary Container if:
+  * Navigating in a new Tab that isn't a Temporary Container to an URL matching the Domain Pattern
+  * The active Tab URL doesn't match the Domain Pattern and then tries to navigate to an URL that matches the Domain Pattern
+
+`Allow to load in Permanent Containers:` Lets you open URLs in Permanent Container Tabs. In this case Tabs will only be reopened when navigating in the Default Container or in Temporary Containers.
 
 
 ## Navigating in Tabs should open new Temporary Containers
