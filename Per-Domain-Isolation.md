@@ -7,7 +7,7 @@ Domain Patterns can have the following format:
 * *Glob/Wildcard match:* e.g. **`*.example.com`** (all example.com subdomains)  
   Note: **`*.example.com`** would not match **`example.com`** so you might need two Per Domain configurations.
 
-`Per Domain Isolation` overwrites [`Global Isolation`](../Global-Isolation) if you change a configuration to something else than `Use Global`.
+`Per Domain Isolation` overwrites [`Global Isolation`](Global-Isolation) if you change a configuration to something else than `Use Global`.
 
 
 ## Always open in new Temporary Container
@@ -21,7 +21,7 @@ Domain Patterns can have the following format:
 
 ## Navigating in Tabs should open new Temporary Containers
 
-**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers. *Note:* [There are exceptions](../Isolation-Notes#navigating-always-isolation-exception)
+**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers. *Note:* [There are exceptions](Isolation-Notes#navigating-always-isolation-exception)
 
 **`If the Navigation Target Domain does not exactly match the active Tabs Domain (Subdomains also get isolated):`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
@@ -41,4 +41,4 @@ Domain Patterns can have the following format:
 
 **`Use Global:`** Will use the `Global Isolation` configuration for the respective `Mouse Click`.
 
-*Note:* [Not all Mouse Clicks can get catched](../Isolation-Notes#mouse-clicks-exception).
+*Note:* [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
