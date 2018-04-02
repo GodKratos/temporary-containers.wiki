@@ -5,11 +5,11 @@ All `Per Domain Isolation` configurations only apply if the active Tab URL match
 Domain Patterns match the active Tabs Domain. If you load the URL `https://example.com/moo` in a Tab, then the Domain is `example.com`.
 
 Domain Patterns can have the following format:
-* *Exact matches:* e.g. **example.com** or **www.example.com**
-* *Glob/Wildcard match:* e.g. ***.example.com** (all example.com subdomains)  
-  Note: ***.example.com** would not match **example.com** so you might need two rules.
+* *Exact matches:* e.g. **`example.com`** or **`www.example.com`**
+* *Glob/Wildcard match:* e.g. **`*.example.com`** (all example.com subdomains)  
+  Note: **`*.example.com`** would not match **`example.com`** so you might need two rules.
 
-Per Domain Isolation overwrites Global Rules if you change a configuration to something else than `Use Global`.
+`Per Domain Isolation` overwrites [`Global Isolation`](../Global-Isolation) if you change a configuration to something else than `Use Global`.
 
 
 ## Always open in new Temporary Container
