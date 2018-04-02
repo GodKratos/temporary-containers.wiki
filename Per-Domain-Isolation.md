@@ -7,7 +7,7 @@ Domain Patterns match the active Tabs Domain. If you load the URL `https://examp
 Domain Patterns can have the following format:
 * *Exact matches:* e.g. **`example.com`** or **`www.example.com`**
 * *Glob/Wildcard match:* e.g. **`*.example.com`** (all example.com subdomains)  
-  Note: **`*.example.com`** would not match **`example.com`** so you might need two rules.
+  Note: **`*.example.com`** would not match **`example.com`** so you might need two Per Domain configurations.
 
 `Per Domain Isolation` overwrites [`Global Isolation`](../Global-Isolation) if you change a configuration to something else than `Use Global`.
 
