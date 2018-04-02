@@ -5,7 +5,7 @@ All `Per Domain Isolation` configurations only apply if the active Tab URL match
 
 ## Always open in new Temporary Container
 
-**`Enabled:`** Will reopen Tabs in a new Temporary Container if the active Tab tries to navigate to a URL that doesn't match the Domain Pattern. Will not reopen as long as the active Tab URL matches the Domain Pattern.
+**`Enabled:`** Will reopen Tabs in a new Temporary Container if the active Tab isn't in a Temporary Container yet and tries to navigate to a URL that matches the Domain Pattern.
 * `Allow to load in Permanent Containers:` Lets you open URLs in Permanent Container Tabs. In this case Tabs will only be reopened when navigating in the Default Container or in Temporary Containers.
 
 
