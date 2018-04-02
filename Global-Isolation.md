@@ -2,7 +2,7 @@ Configurations in `Global Isolation` apply to all Tabs unless overwritten by a s
 
 ## Navigating in Tabs should open new Temporary Containers
 
-**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers. (There are exceptions, see [Notes](#notes) below)
+**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers. ([There are exceptions](https://github.com/stoically/temporary-containers/wiki/Isolation-Notes#navigating-always-isolation-exception))
 
 **`If the Navigation Target Domain does not exactly match the active Tabs Domain (Subdomains also get isolated):`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
