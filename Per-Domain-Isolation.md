@@ -1,7 +1,5 @@
 ## Domain Pattern
 
-All `Per Domain Isolation` configurations only apply if the active Tab URL matches the given Domain Pattern.
-
 Domain Patterns match the active Tabs Domain. If you load the URL `https://example.com/moo` in a Tab, then the Domain is `example.com`.
 
 Domain Patterns can have the following format:
