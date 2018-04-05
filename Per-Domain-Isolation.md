@@ -9,6 +9,10 @@ Domain Patterns can have the following format:
 
 `Per Domain Isolation` overwrites [`Global Isolation`](Global-Isolation) if you change a configuration to something else than `Use Global`.
 
+*Advanced:* If you configure a Domain Pattern in the format **/pattern/flags** it will be parsed as [Regular Expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) and match the Full URL instead of just the Domain.
+
+An example Domain Pattern to match *http://example.com/foo* and *https://example.com/foo* would be: **/^https?:\/\/example.com\/foo/**
+
 
 ## Always open in new Temporary Container
 
