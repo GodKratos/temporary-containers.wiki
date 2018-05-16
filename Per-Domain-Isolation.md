@@ -46,3 +46,7 @@ An example RegExp Pattern to match *`http://example.com/foo`* and *`https://exam
 **`Use Global:`** Will use the `Global Isolation` configuration for the respective `Mouse Click`.
 
 *Note:* [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
+
+## Exclude Target/Link Domains
+
+Domain Patterns added here will not get isolated if encountered in a Navigation or Mouse Click Isolation.
