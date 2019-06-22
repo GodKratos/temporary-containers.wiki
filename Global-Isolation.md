@@ -2,12 +2,14 @@ Configurations in `Global Isolation` apply to all Tabs unless overwritten by a s
 
 ## Navigating in Tabs should open new Temporary Containers
 
-**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers. *Note:* [There are exceptions](Isolation-Notes#navigating-always-isolation-exception)
+**`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers.
 
-**`If the Navigation Target Domain does not exactly match the active Tabs Domain (Subdomains also get isolated):`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
+**`If the Navigation Target Domain does not exactly match the active Tabs Domain - Subdomains also get isolated:`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
-**`If the Navigation Target Domain does not match the active Tabs Domain (Subdomains won't get isolated):`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+**`If the Navigation Target Domain does not match the active Tabs Domain - Subdomains won't get isolated:`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
 
+*Note:*
+- [Not every website navigation is actually a browser navigation which can get isolated](Isolation-Notes#navigating-in-tabs-isolation-exceptions)
 
 ## Mouse Clicks on Links should open new Temporary Containers
 
@@ -15,8 +17,18 @@ Configurations in `Global Isolation` apply to all Tabs unless overwritten by a s
 
 **`Always:`** Every clicked Link in the active Tab will reopen in new Temporary Containers.
 
-**`If the clicked Link Domain does not exactly match the active Tabs Domain (Subdomains also get isolated):`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
+**`If the clicked Link Domain does not exactly match the active Tabs Domain - Subdomains also get isolated:`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
-**`If the clicked Link Domain does not match the active Tabs Domain (Subdomains won't get isolated):`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+**`If the clicked Link Domain does not match the active Tabs Domain - Subdomains won't get isolated:`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
 
-*Note:* [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
+*Note:*
+- [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
+- Navigating in tabs also covers mouse clicks (since it's a navigation), so you might not need to configure mouse clicks, unless you want a more relaxed or strict configuration for a specific mouse click
+
+## Exclude permanent containers from Isolation
+
+Permanent containers added here are excluded from Isolation.
+
+## Exclude domains from Isolation
+
+[Domain Patterns](https://github.com/stoically/temporary-containers/wiki/Per-Domain-Isolation#domain-pattern) added here are excluded in case of Isolation.
