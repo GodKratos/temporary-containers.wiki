@@ -5,7 +5,7 @@
 Domain Patterns match the active Tabs Domain. If you load the URL `https://example.com/moo` in a Tab, then the Domain is `example.com`.
 
 Domain Patterns can have the following format:
-* *Exact matches:* e.g. **`example.com`** or **`www.example.com`**
+* *Exact match:* e.g. **`example.com`** or **`www.example.com`**
 * *Glob/Wildcard match:* e.g. **`*.example.com`** (all example.com subdomains)  
   Note: **`*.example.com`** would not match **`example.com`** so you might need two Per Domain configurations.
 
