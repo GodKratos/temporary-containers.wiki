@@ -54,7 +54,7 @@ A RegExp Pattern to e.g. match *`http://example.com/foo`*, *`https://example.com
 
 *Note:*
 - [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
-- Navigating in tabs also covers mouse clicks (since it's a navigation), so you might not need to configure mouse clicks, unless you want a more relaxed or strict configuration for a specific mouse click
+- Navigating in tabs also covers mouse clicks (since it's a navigation), so you might not need to configure mouse clicks, unless you want a more strict configuration for a specific mouse click.
 
 ## Exclude target domains
 
