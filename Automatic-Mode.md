@@ -7,4 +7,4 @@ In combination with [Multi-Account Containers](https://addons.mozilla.org/firefo
 * Reopens Confirm Page if in Default Container so you can choose between Temporary Container and Permanent Container
 
 *Note:*
-- If you experience a huge delay when new tabs are reopened, maybe even losing typed characters in the address bar, you can change the *Automatic Mode* configuration in the *Advanced* section to help with that.
+- If you experience a huge delay when new tabs are reopened, maybe even losing typed characters in the address bar, you can change the *Automatic Mode* configuration in the *Advanced* section to `Don't reopen`.
