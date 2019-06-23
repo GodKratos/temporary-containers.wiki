@@ -1,3 +1,5 @@
+`Per Domain Isolation` is basically the same as [`Global Isolation`](Global-Isolation), but the configuration only applies per configured `Domain Pattern`, not for all tabs. It overwrites `Navigating in Tabs` and `Mouse Clicks` from `Global Isolation` if you set the configuration to something else than `Use Global`.
+
 ## Domain Pattern
 
 Domain Patterns match the active Tabs Domain. If you load the URL `https://example.com/moo` in a Tab, then the Domain is `example.com`.
@@ -6,8 +8,6 @@ Domain Patterns can have the following format:
 * *Exact matches:* e.g. **`example.com`** or **`www.example.com`**
 * *Glob/Wildcard match:* e.g. **`*.example.com`** (all example.com subdomains)  
   Note: **`*.example.com`** would not match **`example.com`** so you might need two Per Domain configurations.
-
-`Per Domain Isolation` overwrites [`Global Isolation`](Global-Isolation) if you change a configuration to something else than `Use Global`.
 
 *Advanced:* If you configure a Domain Pattern in the format **/pattern/flags** it will be parsed as [Regular Expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) and match the Full URL instead of just the Domain.
 
