@@ -35,7 +35,7 @@ Permanent containers added here are excluded from Isolation.
 
 ## Exclude domains from Isolation
 
-[Domain Patterns](https://github.com/stoically/temporary-containers/wiki/Per-Domain-Isolation#domain-pattern) added here are excluded in case of Isolation.
+[Domain Patterns](https://github.com/stoically/temporary-containers/wiki/Per-Domain-Isolation#domain-pattern) added here are excluded from Isolation.
 
 ---
 
