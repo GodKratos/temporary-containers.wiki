@@ -8,6 +8,8 @@ Isolation lets you configure cases where navigating in tabs or mouse clicks on l
 
 **`If the Navigation Target Domain does not match the active Tabs Domain - Subdomains won't get isolated:`** Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
 
+**`Never:`** No isolation applies.
+
 *Note:*
 - [Not every website navigation is actually a browser navigation which can get isolated](Isolation-Notes#navigating-in-tabs-isolation-exceptions)
 
@@ -20,6 +22,8 @@ Isolation lets you configure cases where navigating in tabs or mouse clicks on l
 **`If the clicked Link Domain does not exactly match the active Tabs Domain - Subdomains also get isolated:`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
 **`If the clicked Link Domain does not match the active Tabs Domain - Subdomains won't get isolated:`** Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+
+**`Never:`** No isolation applies.
 
 *Note:*
 - [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
