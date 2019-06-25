@@ -1,8 +1,5 @@
 Isolation lets you configure cases where navigating in tabs or mouse clicks on links should open new Temporary Containers instead of just navigating to the target domain, hence isolating the origin domain.
 
-*Note:*
-- `Navigating in Tabs` and `Mouse Clicks` in `Global Isolation` apply to all Tabs unless overwritten by a specific [`Per Domain Isolation`](Per-Domain-Isolation) configuration. `Exclude permanent containers` and `Exclude domains` can't get overwritten.
-
 ## Navigating in Tabs should open new Temporary Containers
 
 **`Always:`** Every Navigation in the active Tab will reopen in new Temporary Containers.
@@ -39,3 +36,8 @@ Permanent containers added here are excluded from Isolation.
 ## Exclude domains from Isolation
 
 [Domain Patterns](https://github.com/stoically/temporary-containers/wiki/Per-Domain-Isolation#domain-pattern) added here are excluded from Isolation.
+
+---
+
+*Note:*
+- `Navigating in Tabs` and `Mouse Clicks` in `Global Isolation` apply to all Tabs unless overwritten by a specific [`Per Domain Isolation`](Per-Domain-Isolation) configuration. `Exclude permanent containers` and `Exclude domains` can't get overwritten.
