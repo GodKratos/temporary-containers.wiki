@@ -1,4 +1,4 @@
-- Open a new tab and navigate to "about:debugging"
+- Open a new tab and navigate to `about:debugging`
 - Tick the "Enable debugging" checkbox (untick again when you're done posting the Issue)
 - Scroll down to Temporary Containers and click the "Debug" link
 - Confirm the dialog with OK, you now see "Developer Tools" with "Console" selected
