@@ -5,7 +5,7 @@
 - Type into the console `log.DEBUG=true`, it should respond with "true" (type `log.DEBUG=false` into the console when you're done posting the Issue)
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
-- Copy everything in the console, paste it into a .txt file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
+- Copy everything in the console, paste it into a .log file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
 
 
 Please be aware that if you configured a Proxy in Firefox, details about it (except password) will show up in the debug log.
@@ -21,7 +21,7 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 - Type into the console `log.DEBUG=true`, it should respond with "true" (type `log.DEBUG=false` into the console when you're done posting the Issue)
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
-- Copy everything in the console, paste it into a .txt file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
+- Copy everything in the console, paste it into a .log file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
 
 
 ---
@@ -36,4 +36,4 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 - Type into the console `localStorage.setItem('debug', true)`, it should respond with "true" (type `localStorage.setItem('debug', false)` into the console when you're done posting the Issue)
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
-- Copy everything in the console, paste it into a .txt file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
+- Copy everything in the console, paste it into a .log file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
