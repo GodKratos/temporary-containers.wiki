@@ -60,17 +60,17 @@ Every Navigation in the active Tab will reopen in new Temporary Containers.
 #### Use Global
 Will use the `Global Isolation` configuration for the respective `Mouse Click`.
 
-#### Always
-Every clicked Link in the active Tab will reopen in new Temporary Containers.
-
-#### Different from Tab Domain & Subdomains
-Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
-
-#### Different from Tab Domain
-Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
-
 #### Never
 No isolation applies.
+
+#### Different from Tab Domain & Subdomains
+Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+
+#### Different from Tab Domain
+Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
+
+#### Always
+Every clicked Link in the active Tab will reopen in new Temporary Containers.
 
 ### Notes
 - [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
