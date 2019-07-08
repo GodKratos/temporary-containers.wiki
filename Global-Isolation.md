@@ -4,8 +4,8 @@ Isolation lets you configure cases where navigating in tabs or mouse clicks on l
 
 ### Target Domain
 
-#### Always
-Every Navigation in the active Tab will reopen in new Temporary Containers.
+#### Never
+No isolation applies.
 
 #### Different from Tab Domain & Subdomains
 Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
@@ -13,8 +13,8 @@ Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate
 #### Different from Tab Domain
 Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
-#### Never
-No isolation applies.
+#### Always
+Every Navigation in the active Tab will reopen in new Temporary Containers.
 
 ### Notes
 - [Not every website navigation is actually a browser navigation which can get isolated](Isolation-Notes#navigating-in-tabs-isolation-exceptions)
@@ -24,16 +24,18 @@ No isolation applies.
 
 `Middle Mouse`, `Ctrl/Cmd+Left Mouse` and `Left Mouse`
 
-#### Always
-Every clicked Link in the active Tab will reopen in new Temporary Containers.
+#### Never
+No isolation applies.
+
 #### Different from Tab Domain & Subdomains
 Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
 
 #### Different from Tab Domain
 Will reopen clicked Links in new Temporary Containers if the clicked Link is a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
-#### Never
-No isolation applies.
+#### Always
+Every clicked Link in the active Tab will reopen in new Temporary Containers.
+
 
 ### Notes
 - [Not all Mouse Clicks can get catched](Isolation-Notes#mouse-clicks-exception).
