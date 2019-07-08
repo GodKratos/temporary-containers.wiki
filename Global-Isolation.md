@@ -8,10 +8,10 @@ Isolation lets you configure cases where navigating in tabs or mouse clicks on l
 Every Navigation in the active Tab will reopen in new Temporary Containers.
 
 #### Different from Tab Domain & Subdomains
-Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
+Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
 
 #### Different from Tab Domain
-Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
 
 #### Never
 No isolation applies.
