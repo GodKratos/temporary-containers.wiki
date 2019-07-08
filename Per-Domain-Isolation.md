@@ -37,17 +37,18 @@ Lets you open URLs matching the Domain Pattern in Permanent Container Tabs
 #### Use Global
 Will use the `Global Isolation` configuration for `Navigating`.
 
+#### Never
+No isolation applies.
+
+#### Different from Tab Domain & Subdomains
+Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
+
+#### Different from Tab Domain
+Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
+
 #### Always
 Every Navigation in the active Tab will reopen in new Temporary Containers.
 
-#### Different from Tab Domain & Subdomains
-Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not exactly match the active Tabs Domain. Subdomains do not match exactly and hence get also isolated.
-
-#### Different from Tab Domain
-Will reopen Tabs in new Temporary Containers if the active Tab tries to navigate to a URL whose Domain does not match the active Tabs Domain. All Subdomains also match and hence won't get isolated.
-
-#### Never
-No isolation applies.
 
 ### Notes
 - [Not every website navigation is actually a browser navigation which can get isolated](Isolation-Notes#navigating-in-tabs-isolation-exceptions)
