@@ -12,7 +12,7 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 
 ---
 
-**Firefox 68**
+**Firefox 69**
 
 - Open a new tab and navigate to `about:debugging#/runtime/this-firefox`
 - Tick the "Enable extension debugging." checkbox if available (untick again when you're done posting the Issue)
@@ -27,7 +27,6 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 ---
 
 #### While the Add-on initializes
-(TC v1.0beta, Firefox <68)
 
 - Open a new tab and navigate to `about:debugging`
 - Tick the "Enable debugging" checkbox (untick again when you're done posting the Issue)
