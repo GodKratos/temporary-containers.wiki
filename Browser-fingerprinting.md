@@ -5,3 +5,7 @@ Want to avoid fingerprinting? Well, unfortunately I have no good news for you. E
 The less extreme approaches are different profiles or browsers, with significant different configurations.
 
 I'm also looking into providing ways to change the fingerprint of Temporary Containers compared to default/permanent Containers - however, this mostly lacks Firefox API support at this point - like switching on Firefox privacy-configurations per container.
+
+---
+
+If you're looking for a more profound read about browser fingerprinting, try here: https://blog.torproject.org/browser-fingerprinting-introduction-and-challenges-ahead
