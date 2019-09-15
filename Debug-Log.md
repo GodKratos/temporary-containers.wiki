@@ -13,6 +13,8 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 
 #### While the Add-on initializes
 
+(e.g. issues occuring on Firefox start)
+
 - Open a new tab and navigate to `about:debugging#/runtime/this-firefox`
 - Scroll down and click "Inspect" to the right of "Temporary Containers"
 - You now see "Developer Tools" with "Console" selected
