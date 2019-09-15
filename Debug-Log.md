@@ -1,7 +1,6 @@
 - Open a new tab and navigate to `about:debugging#/runtime/this-firefox`
-- Tick the "Enable extension debugging." checkbox if available (untick again when you're done posting the Issue)
 - Scroll down and click "Inspect" to the right of "Temporary Containers"
-- Confirm the dialog with OK, you now see "Developer Tools" with "Console" selected
+- You now see "Developer Tools" with "Console" selected
 - Type into the console `log.DEBUG=true`, it should respond with "true" (type `log.DEBUG=false` into the console when you're done posting the Issue)
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
@@ -14,10 +13,9 @@ Please be aware that if you configured a Proxy in Firefox, details about it (exc
 
 #### While the Add-on initializes
 
-- Open a new tab and navigate to `about:debugging`
-- Tick the "Enable debugging" checkbox (untick again when you're done posting the Issue)
-- Scroll down to Temporary Containers and click the "Debug" link
-- Confirm the dialog with OK, you now see "Developer Tools" with "Console" selected
+- Open a new tab and navigate to `about:debugging#/runtime/this-firefox`
+- Scroll down and click "Inspect" to the right of "Temporary Containers"
+- You now see "Developer Tools" with "Console" selected
 - Type into the console `localStorage.setItem('debug', true)`, it should respond with "true" (type `localStorage.setItem('debug', false)` into the console when you're done posting the Issue)
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
