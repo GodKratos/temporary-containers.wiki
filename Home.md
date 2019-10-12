@@ -1,1 +1,1 @@
-Welcome to the firefox-add-on-temporary-containers wiki!
+Check the Pages on the right for information about Temporary Containers. Maybe you also find something useful in [issues labeled as support](https://github.com/stoically/temporary-containers/issues?q=label%3Asupport).
