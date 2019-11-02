@@ -1,4 +1,4 @@
-Preferences from the managed storage overwrite local preferences when the Add-on initializes. To add managed storage, create a file called `.json` in one of the [supported locations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Manifest_location) in the [needed format](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests). The `data` key must contain a full preferences export.
+Preferences from the managed storage overwrite local preferences when the Add-on initializes. To add managed storage, create a file called `{c607c8df-14a7-4f28-894f-29e8722976af}.json` in one of the [supported locations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Manifest_location) in the [needed format](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests). The `data` key must contain a full preferences export.
 
 Example:
 
