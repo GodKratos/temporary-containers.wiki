@@ -8,3 +8,4 @@ In combination with [Multi-Account Containers](https://addons.mozilla.org/firefo
 
 *Note:*
 - If you experience a huge delay when new tabs are reopened, maybe even losing typed characters in the address bar, you can change the *Automatic Mode* configuration in the *Advanced* section to `Don't reopen [..] but instead on navigation`.
+- If you have configured "New Tab" to "Blank Page" in Firefox, then instant reopening of tabs doesn't work due to missing Firefox APIs. In this case the reopening happens on the first navigation in the new tab.
