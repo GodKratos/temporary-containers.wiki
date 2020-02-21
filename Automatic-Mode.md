@@ -1,4 +1,6 @@
-Automatically reopen Tabs in new Temporary Containers when
+The Automatic Mode will overwrite your standard ways of opening new tabs - even when opened from an external program. Instead of opening tabs in No Container, it will open them in a freshly created Temporary Container. No more cookie, cache and storage collecting in one place, everything happens in its own isolated Temporary Container. If you enable Automatic Mode, you should also configure Mouse Clicks to open new Temporary Containers.
+
+Automatically reopens Tabs in new Temporary Containers when
 * Opening a new Tab
 * A Tab tries to load a Link in the Default Container
 * An external Program opens a Link in the Browser
