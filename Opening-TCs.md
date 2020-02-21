@@ -1,5 +1,5 @@
 
-- Automatically in "Automatic Mode"
+- Automatically in [Automatic Mode](Automatic-Mode)
 - [Isolation](Global-Isolation):
   - Configuring per Domain
   - MiddleMouse Click on a Link*
