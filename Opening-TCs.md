@@ -1,14 +1,13 @@
-
 - Automatically in [Automatic Mode](Automatic-Mode)
+- Clicking the "Temporary Containers"-Icon
+- Clicking on "Open Link in New Temporary Container Tab" in the ContextMenu of a Link
+- Pressing the Alt+C Shortcut
 - [Isolation](Global-Isolation):
   - Configuring per Domain
   - MiddleMouse Click on a Link*
   - Ctrl/Cmd+LeftMouse Click on a Link*
   - LeftMouse Click on a Link*
   - Configuring based on Navigation Target*
-- Clicking the "Temporary Containers"-Icon
-- Clicking on "Open Link in New Temporary Container Tab" in the ContextMenu of a Link
-- Pressing the Alt+C Shortcut
 
 * Configurable in the Preferences Globally and Per Domain (disabled by default)
 
