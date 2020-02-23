@@ -4,5 +4,9 @@ There's a feature that lets you open special Temporary Containers that automatic
 
 ## Cookies
 
-Sometimes you might want to set and send a specific cookie even when browsing in a Temporary Container. The advanced Set Cookies feature lets you configure on which websites cookies should be set. Setting cookies can make you easier fingerprintable. Especially when they contain user/session-specific data. Avoid setting cookies if you can.
+Sometimes you might want to set and send a specific cookie even when browsing in a Temporary Container. The advanced Cookies feature lets you configure on which websites cookies should be set. Setting cookies can make you easier fingerprintable. Especially when they contain user/session-specific data. Avoid setting cookies if you can.
+
+## Scripts
+
+**Never add scripts from untrusted sources!** Sometimes you might want to execute scripts when browsing in a Temporary Container, to e.g. modify localStorage. The advanced Scripts feature lets you configure on which websites scripts should be executed. Executing scripts can make you easier fingerprintable. Avoid executing scripts if you can.
 
