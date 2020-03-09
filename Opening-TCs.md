@@ -15,14 +15,14 @@
 
 ### Other Keyboard Shortcuts
 
-*Open Tabs in the currently active Container by*
+Open Tabs in the currently active Container by
 
 - Pressing Alt+X*
 - It's also possible to Middle Mouse or Ctrl/Cmd+Left Click on the default new tab icon
 
-*Open Tabs in new "No Container" Tabs (might be useful in Automatic Mode)*
+Open Tabs in new "No Container" Tabs (might be useful in Automatic Mode)
 
 - Pressing Alt+N* (Tab) or Shift+Alt+C* (Window)
 - It's also possible to RightClick ContextMenu on a Link "Open Link in New Container Tab" > "No Container"
 
-* Disabled by default. Need to be activated in the Advanced Add-on options.
+\* Disabled by default. Need to be activated in the Advanced Add-on options.
