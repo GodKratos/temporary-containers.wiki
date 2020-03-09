@@ -9,7 +9,7 @@
   - LeftMouse Click on a Link*
   - Configuring based on Navigation Target*
 
-* Configurable in the Preferences Globally and Per Domain (disabled by default)
+\* Configurable in the Preferences Globally and Per Domain (disabled by default)
 
 *Notes: Isolation wont work on or to addons.mozilla.org. Firefox prevents content scripts on and canceling requests to that domain.*
 
