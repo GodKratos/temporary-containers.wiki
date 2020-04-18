@@ -27,7 +27,7 @@ Will reopen Tabs in a new Temporary Container if:
 Lets you open URLs matching the Domain Pattern in Permanent Container Tabs
 
 #### Disable if Navigation in Temporary Containers
-Lets you open URLs matching the Domain Pattern in Permanent Container Tabs
+Lets you open URLs matching the Domain Pattern in Temporary Container Tabs
 
 
 ## Navigation
