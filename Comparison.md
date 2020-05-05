@@ -13,7 +13,7 @@ FPI is powerful, in fact the way it manages storage made containers possible in 
 Things FPI can't do compared to TC
 
 - Same as with "Private Windows" and “Disabled third-party cookies” applies: FPI is not a data cleaner, repeated visits to the same first party have the same storage unless the storage is cleared somehow. TC has new storage for every new TC.
-- FPI is strict and can't be relaxed per domain or tab. TC allows you to relax its isolation per domain, tab and event container; e.g. for situations where you want to make sure everything works as normal, like payments, you can exclude a whole permanent container
+- FPI is strict and can't be relaxed per domain or tab. TC allows you to relax its isolation per domain, tab and even container; e.g. for situations where you want to make sure everything works as normal, like payments, you can exclude a whole permanent container
 
 If you're interested in a deep-dive into comparison with FPI or even want to participate in the discussion, then <a href="https://github.com/ghacksuserjs/ghacks-user.js/issues/395" target="_blank">you can here</a>.
 
