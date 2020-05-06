@@ -20,8 +20,7 @@ Temporary Containers is Free Software / OpenSource published under the MIT Licen
 
 - **[Decentraleyes:](https://addons.mozilla.org/firefox/addon/decentraleyes/)** Protects you against tracking through “free”, centralized, content delivery by automatically injecting local resources if possible.
 - **[HTTPS Everywhere:](https://addons.mozilla.org/firefox/addon/https-everywhere)** Automatically redirects you to the secure version of websites if available.
-- **[Request Control:](https://addons.mozilla.org/firefox/addon/requestcontrol/)** Lets you filter session, ref, utm and more query parameters from URLs and can also circumvent outgoing trackers on websites
-- **[Skip Redirect:](https://addons.mozilla.org/firefox/addon/skip-redirect/)** Automatically skip redirects if possible
-- **[uBlock Origin:](https://addons.mozilla.org/firefox/addon/ublock-origin/)** I guess you already know this one. If not, check it out.
+- **[ClearURLs:](https://addons.mozilla.org/firefox/addon/clearurls/)** Remove tracking elements from URLs
+- **[uBlock Origin:](https://addons.mozilla.org/firefox/addon/ublock-origin/)** I guess you already know this one. If not, check it out
 
 You might also want to check out **[github.com/ghacksuserjs/ghacks-user.js](https://github.com/ghacksuserjs/ghacks-user.js)**, which has comprehensive information regarding [Firefox configurations](https://github.com/ghacksuserjs/ghacks-user.js/wiki/1.1-Overview) and [a list of Add-ons](https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions).
