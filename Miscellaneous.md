@@ -18,7 +18,6 @@ Temporary Containers is Free Software / OpenSource published under the MIT Licen
 
 ### Recommended privacy enhancing Add-ons
 
-- **[Decentraleyes:](https://addons.mozilla.org/firefox/addon/decentraleyes/)** Protects you against tracking through “free”, centralized, content delivery by automatically injecting local resources if possible.
 - **[HTTPS Everywhere:](https://addons.mozilla.org/firefox/addon/https-everywhere)** Automatically redirects you to the secure version of websites if available.
 - **[ClearURLs:](https://addons.mozilla.org/firefox/addon/clearurls/)** Remove tracking elements from URLs
 - **[uBlock Origin:](https://addons.mozilla.org/firefox/addon/ublock-origin/)** I guess you already know this one. If not, check it out
