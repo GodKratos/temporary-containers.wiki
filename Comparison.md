@@ -19,7 +19,7 @@ If you're interested in a deep-dive into comparison with FPI or even want to par
 
 ### Total Cookie Protection
 
-[Total Cookie Protection](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/) introduced in Firefox 86 as part of [ETP Strict Mode](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_adjust-your-global-enhanced-tracking-protection-settings): TCP is based on FPI and so the core difference applies: TCP is not a data cleaner. The difference to FPI is that it automatically relaxes the container bounds based on some heuristic. As of yet the heuristics can't be manually configured and if a website breaks you have to change the whole ETP setting, so less control compared to TC Isolation settings.
+[Total Cookie Protection](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/) was introduced in Firefox 86 as part of [ETP Strict Mode](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_adjust-your-global-enhanced-tracking-protection-settings). TCP is based on FPI and so the core difference applies: TCP is not a data cleaner. The difference to FPI is that it automatically relaxes the container bounds based on some heuristic. As of yet the heuristics can't be manually configured and if a website breaks you have to change the whole ETP setting, so less control compared to TC Isolation settings.
 
 ### Cookies AutoDelete
 
