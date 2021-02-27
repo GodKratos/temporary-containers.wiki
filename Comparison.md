@@ -17,6 +17,10 @@ Things FPI can't do compared to TC
 
 If you're interested in a deep-dive into comparison with FPI or even want to participate in the discussion, then <a href="https://github.com/ghacksuserjs/ghacks-user.js/issues/395" target="_blank">you can here</a>.
 
+### Total Cookie Protection
+
+- [Total Cookie Protection](https://blog.mozilla.org/security/2021/02/23/total-cookie-protection/) introduced in Firefox 86 as part of [ETP Strict Mode](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_adjust-your-global-enhanced-tracking-protection-settings): Same as with FPI applies - TCP is not a data cleaner - with the difference that it automatically relaxes the container bounds based on some heuristic. As of yet the heuristics can't be manually configured and if a website breaks you have to change the whole ETP setting, so less control compared to TC Isolation settings.
+
 ### Cookies AutoDelete
 
 The same as with "Private Windows" and “Disabled third-party cookies” applies as long as the cookie storage isn’t cleared — which depends on which settings you have in CAD and defaults to manually clicking "Clean". It’s still pretty useful to use Cookies AutoDelete: it can keep your permanent container clean from unwanted Cookies.
