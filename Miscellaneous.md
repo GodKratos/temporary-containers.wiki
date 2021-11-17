@@ -18,7 +18,6 @@ Temporary Containers is Free Software / OpenSource published under the MIT Licen
 
 ### Recommended privacy enhancing Add-ons
 
-- **[HTTPS Everywhere:](https://addons.mozilla.org/firefox/addon/https-everywhere)** Automatically redirects you to the secure version of websites if available.
 - **[ClearURLs:](https://addons.mozilla.org/firefox/addon/clearurls/)** Remove tracking elements from URLs
 - **[uBlock Origin:](https://addons.mozilla.org/firefox/addon/ublock-origin/)** I guess you already know this one. If not, check it out
 
