@@ -5,7 +5,7 @@
 - Now reproduce your issue
 - Switch back to the "Developer Tools", select everything in the console
 - Copy everything in the console, paste it into a .log file, save the file, and attach it to the issue by drag&drop'ing it into the text-box 
-- Type `tmp.log.DEBUG=false`into the console to disable logging
+- Type `tmp.log.DEBUG=false` into the console to disable logging
 
 Please be aware that if you configured a Proxy in Firefox, details about it (except password) will show up in the debug log.
 
