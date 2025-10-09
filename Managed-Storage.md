@@ -1,28 +1,74 @@
-Preferences from the managed storage overwrite local preferences when the Add-on initializes. To add managed storage, create a file called `{c607c8df-14a7-4f28-894f-29e8722976af}.json` in one of the [supported locations](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Manifest_location) in the [needed format](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_manifests#Managed_storage_manifests). The `data` key must contain a full preferences export.
+# Enterprise Managed Storage Configuration
 
-Example:
+Temporary Containers Plus includes comprehensive managed storage support for enterprise environments. Administrators can configure and lock extension settings through Firefox Enterprise Policies, providing centralized management across organizations.
 
-`~/.mozilla/managed-storage/{c607c8df-14a7-4f28-894f-29e8722976af}.json`
+## Key Features
 
-with content
+- **Policy-based configuration management** - Configure settings through Firefox Enterprise Policy
+- **Setting locking** - Prevent users from modifying critical security settings  
+- **Centralized deployment** - Deploy consistent configurations across organizations
+- **Real-time policy updates** - Changes apply without extension restart
+- **Cross-platform support** - Windows Group Policy, macOS profiles, and Linux policies
 
+> **⚠️ IMPORTANT WARNING**
+>
+> **No Setting Validation**: The extension currently does not validate managed storage configurations. Invalid setting names, incorrect data types, or malformed values in your policy configuration will cause runtime errors and may prevent the extension from functioning properly.
+>
+> **Always verify your configuration** by testing in a development environment first and checking the browser console for errors after deployment.
+
+## Quick Start
+
+For detailed configuration instructions, templates, and enterprise deployment guides, see the **[Enterprise Documentation](https://github.com/GodKratos/temporary-containers/tree/main/docs/enterprise)** in the main repository:
+
+- **[Complete Setup Guide](https://github.com/GodKratos/temporary-containers/blob/main/docs/enterprise/MANAGED_STORAGE.md)** - Step-by-step configuration for all platforms
+- **[Configuration Schema](https://github.com/GodKratos/temporary-containers/blob/main/docs/enterprise/managed-storage-schema.json)** - Complete schema reference
+- **[Example Configurations](https://github.com/GodKratos/temporary-containers/blob/main/docs/enterprise/managed-storage-example.json)** - Working configuration examples
+- **[Policy Templates](https://github.com/GodKratos/temporary-containers/tree/main/docs/enterprise/policy-templates)** - Pre-built security configurations
+
+## Basic Configuration Example
+
+Modern managed storage configuration uses Firefox Enterprise Policy with the new extension ID:
+
+### Windows Group Policy
 ```json
 {
-  "name": "{c607c8df-14a7-4f28-894f-29e8722976af}",
-  "description": "ignored",
-  "type": "storage",
-  "data":
-  {
-    "version": "1.4beta1",
-    "date": 1572695327640,
-    "preferences": {
-      "automaticMode": {
-        "active": true,
-        "newTab": "created"
-      },
-      ...<rest of the export>...
+  "policies": {
+    "3rdparty": {
+      "Extensions": {
+        "{1ea2fa75-677e-4702-b06a-50fc7d06fe7e}": {
+          "version": "1.0.0",
+          "policy_name": "Corporate Security Policy",
+          "locked_settings": ["automaticMode.active", "deletesHistory.active"],
+          "preferences": {
+            "automaticMode": {
+              "active": true,
+              "newTab": "created"
+            },
+            "container": {
+              "namePrefix": "corp-tmp",
+              "color": "blue",
+              "removal": 300000
+            },
+            "deletesHistory": {
+              "active": true,
+              "automaticMode": "automatic"
+            }
+          }
+        }
+      }
     }
   }
 }
 ```
+
+### Linux/macOS Configuration
+For Linux, place the configuration in `/etc/firefox/policies/policies.json`. For macOS, use a configuration profile with the same structure.
+
+## Advanced Configuration
+
+For complex enterprise deployments requiring custom security policies, refer to the complete enterprise documentation which includes additional templates and configuration options for specific organizational requirements.
+
+## Support
+
+For enterprise support, configuration assistance, and additional templates, please refer to the [Enterprise Documentation](https://github.com/GodKratos/temporary-containers/tree/main/docs/enterprise) or contact the maintainers with your specific requirements.
 
