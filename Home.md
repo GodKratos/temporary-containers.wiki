@@ -36,6 +36,7 @@ Welcome. This wiki is the user‑facing documentation for the Temporary Containe
 ### 7. Help & Support
 - [Troubleshooting](Troubleshooting)
 - [Enable Debug Log](Debug-Log)
+- [FAQ](FAQ)
 
 If you can’t find what you need, search existing issues or open a new one: https://github.com/GodKratos/temporary-containers/issues
 
