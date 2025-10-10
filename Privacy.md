@@ -1,3 +1,9 @@
-Every new Container [isolates local data that websites create](https://wiki.mozilla.org/Security/Contextual_Identity_Project/Containers#What_is_.28and_isn.27t.29_separated_between_Containers) (First- and Third-Party Cookies, localStorage, indexedDB, HTTP data cache, Image Cache and any other areas supported by originAttributes - except HSTS and OCSP) from each other - that makes it harder to track you and thus enhances your privacy. Also - when the last tab in an automatically created Temporary Container closes it gets deleted (after 15minutes by default, so you can Undo Close Tabs in that timeframe) - and with it all data that websites created inside that Container. As a bonus it'll strip referer information if you use Isolation to open new Temporary Containers.
+Every new temporary container [isolates local data](https://wiki.mozilla.org/Security/Contextual_Identity_Project/Containers#What_is_.28and_isn.27t.29_separated_between_Containers) (cookies, localStorage, indexedDB, cache, etc.; excluding HSTS & OCSP). When the last tab in a temporary container closes the container is scheduled for deletion (default 15‑minute grace so you can undo close). On deletion all associated site data is removed.
 
-Besides enhancing privacy containers also do something for security. They help preventing CSRF, clickjacking, or other attacks which rely on the presence of ambient credentials. [See here](https://github.com/stoically/temporary-containers/wiki/Comparison) for comparisons with other privacy enhancing methods.
+Isolation rules (navigation or mouse click) can optionally force referer stripping and open targets in a fresh container—see [Global Isolation](Global-Isolation) / [Per-Domain Rules](Per-Domain-Rules).
+
+Security benefits: compartmentalization reduces cross‑site request forgery exposure and limits persistence of ambient credentials in unrelated browsing contexts.
+
+Compare approaches: [Comparison](Comparison) | Fingerprinting context: [Browser Fingerprinting](Browser-fingerprinting)
+
+Related configuration pages: [General Settings](General-Settings) (container deletion timing), [History Deletion Containers](History-Deletion) (adds global history removal layer).

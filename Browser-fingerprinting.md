@@ -9,3 +9,6 @@ I'm also looking into providing ways to change the fingerprint of Temporary Cont
 ---
 
 If you're looking for a more profound read about browser fingerprinting, try here: https://blog.torproject.org/browser-fingerprinting-introduction-and-challenges-ahead
+
+---
+Related: [Privacy](Privacy) | [Comparison](Comparison)

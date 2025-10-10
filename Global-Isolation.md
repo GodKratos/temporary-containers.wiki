@@ -1,5 +1,7 @@
 Isolation lets you configure cases where navigating in tabs or mouse clicks on links should open new Temporary Containers instead of just navigating to the target domain, hence isolating the origin domain.
 
+> Prefer using [Automatic Mode](General-Settings#automatic-mode) first. Automatic Mode opens every new unassigned tab in a fresh Temporary Container before the first page loads, which already covers the core isolation goal for most users. With Automatic Mode enabled, many people can leave the Global Isolation "Navigation" and "Mouse Click" settings at their defaults unless they need extra re-isolation when moving between different domains inside the *same* tab session.
+
 ## Navigation
 
 ### Target Domain
