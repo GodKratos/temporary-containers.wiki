@@ -4,7 +4,7 @@ This guide helps you install and get value from Temporary Containers Plus in und
 
 ## 1. Install
 - Install from AMO: https://addons.mozilla.org/firefox/addon/temporary-containers-plus/
-- After installation the toolbar icon appears (a page symbol). If it’s hidden: right‑click toolbar > Customize > drag it into place.
+- After installation you may be prompted to pin the toolbar icon (a page symbol). If you don’t pin it, you can find it under the Extensions button (puzzle piece) and pin it later.
 
 ## 2. Core Concept
 Every new temporary container has completely isolated storage (cookies, localStorage, cache, etc). When the last tab in that container closes, the container is eventually deleted (default: 15 minutes delay so you can Undo Close Tab). Result: cross‑site tracking is harder and leftover junk doesn’t accumulate.
