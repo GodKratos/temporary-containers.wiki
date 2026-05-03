@@ -5,7 +5,7 @@ Temporary Containers Plus includes comprehensive managed storage support for ent
 ## Key Features
 
 - **Policy-based configuration management** - Configure settings through Firefox Enterprise Policy
-- **Setting locking** - Prevent users from modifying critical security settings  
+- **Setting locking** - Prevent users from modifying critical security settings
 - **Centralized deployment** - Deploy consistent configurations across organizations
 - **Real-time policy updates** - Changes apply without extension restart
 - **Cross-platform support** - Windows Group Policy, macOS profiles, and Linux policies
@@ -30,6 +30,7 @@ For detailed configuration instructions, templates, and enterprise deployment gu
 Modern managed storage configuration uses Firefox Enterprise Policy with the new extension ID:
 
 ### Windows Group Policy
+
 ```json
 {
   "policies": {
@@ -38,6 +39,7 @@ Modern managed storage configuration uses Firefox Enterprise Policy with the new
         "{1ea2fa75-677e-4702-b06a-50fc7d06fe7e}": {
           "version": "1.0.0",
           "policy_name": "Corporate Security Policy",
+          "suppress_first_run_page": true,
           "locked_settings": ["automaticMode.active", "deletesHistory.active"],
           "preferences": {
             "automaticMode": {
@@ -62,13 +64,17 @@ Modern managed storage configuration uses Firefox Enterprise Policy with the new
 ```
 
 ### Linux/macOS Configuration
+
 For Linux, place the configuration in `/etc/firefox/policies/policies.json`. For macOS, use a configuration profile with the same structure.
 
 ## Advanced Configuration
 
 For complex enterprise deployments requiring custom security policies, refer to the complete enterprise documentation which includes additional templates and configuration options for specific organizational requirements.
 
+### Suppressing the First-Run Settings Page
+
+By default, the extension opens the settings page automatically on first install. In managed deployments where the addon or its policy is redeployed at Firefox startup, this can cause the settings page to appear on every boot. Set `"suppress_first_run_page": true` at the top level of your policy to prevent this.
+
 ## Support
 
 For enterprise support, configuration assistance, and additional templates, please refer to the [Enterprise Documentation](https://github.com/GodKratos/temporary-containers/tree/main/docs/enterprise) or contact the maintainers with your specific requirements.
-
