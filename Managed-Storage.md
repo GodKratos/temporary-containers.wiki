@@ -63,6 +63,33 @@ Modern managed storage configuration uses Firefox Enterprise Policy with the new
 }
 ```
 
+## Keyboard Shortcut Configuration
+
+The `commands` key lets you override or clear the extension's keyboard shortcuts centrally, without requiring per-machine changes via `about:addons`.
+
+| Command name                              | Default shortcut |
+| ----------------------------------------- | ---------------- |
+| `new_temporary_container_tab`             | Alt+C            |
+| `new_same_container_tab`                  | Alt+X            |
+| `new_no_container_tab`                    | Alt+N            |
+| `new_no_container_window_tab`             | Alt+Shift+N      |
+| `new_temporary_container_tab_current_url` | Alt+O            |
+| `new_no_history_tab`                      | Alt+P            |
+| `toggle_isolation`                        | Alt+I            |
+
+Set a command's value to a shortcut string to assign it, or `null` (or an empty string `""`) to reset it to its manifest default.
+
+```json
+{
+  "commands": {
+    "new_temporary_container_tab": "Alt+Shift+C",
+    "new_no_container_tab": null
+  }
+}
+```
+
+Shortcut strings must follow Firefox's key combination format: one or more modifiers (`Ctrl`, `Alt`, `Shift`, `MacCtrl`, `Command`, `Meta`) plus a key (letter, digit, or `F1`–`F12`). See [Firefox keyboard shortcut documentation](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/commands#shortcut_values) for the full syntax.
+
 ### Linux/macOS Configuration
 
 For Linux, place the configuration in `/etc/firefox/policies/policies.json`. For macOS, use a configuration profile with the same structure.
