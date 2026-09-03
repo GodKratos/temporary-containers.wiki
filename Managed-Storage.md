@@ -77,13 +77,14 @@ The `commands` key lets you override or clear the extension's keyboard shortcuts
 | `new_no_history_tab`                      | Alt+P            |
 | `toggle_isolation`                        | Alt+I            |
 
-Set a command's value to a shortcut string to assign it, or `null` (or an empty string `""`) to reset it to its manifest default.
+Set a command's value to a shortcut string to assign it, an empty string `""` to clear it entirely (no shortcut), or `null` to reset it to its manifest default.
 
 ```json
 {
   "commands": {
     "new_temporary_container_tab": "Alt+Shift+C",
-    "new_no_container_tab": null
+    "new_no_container_tab": "",
+    "new_same_container_tab": null
   }
 }
 ```
